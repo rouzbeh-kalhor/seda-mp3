@@ -27,7 +27,7 @@ SedaMP3 turns local media files into MP3 audio without sending them to a convers
 ## Quick start
 
 1. [Download `index.html`](https://raw.githubusercontent.com/rouzbeh-kalhor/seda-mp3/main/index.html) (save the file locally).
-2. Open it in a recent desktop version of Chrome or Edge. If local-file worker restrictions prevent conversion, use a local HTTP server.
+2. Open the downloaded HTML file directly in a recent desktop version of Chrome or Edge. No installation, local server or command-line setup is required.
 3. Choose **Batch conversion** or **Single file & audio comparison**.
 4. Add media files, select an audio profile and quality, then start conversion.
 5. Save the MP3 output or download the completed batch as a ZIP archive.
@@ -51,16 +51,6 @@ The file picker accepts common media containers and audio formats, including MP4
 - Direct folder writing requires a secure context and File System Access API support. ZIP download is the alternative.
 - Large files and high worker counts can consume considerable memory. Start with one worker on memory-constrained devices.
 - Keep the tab open and prevent the device from sleeping during conversion. The queue is not persisted across reloads.
-
-## Run locally
-
-No package installation or application build is required. After obtaining the HTML file, if opening it directly does not work because of browser origin restrictions, run the following command from its folder with Python 3 installed:
-
-```bash
-python -m http.server 8080 --bind 127.0.0.1
-```
-
-Open <http://127.0.0.1:8080/>. On systems where Python 3 is exposed as `python3`, use that command instead. Stop the local server with Ctrl+C.
 
 ## How it works
 
